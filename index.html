@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Contratación</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gestión de Contratación</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Contratos</a>
+      <a href="#">Empleados</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="formulario">
+      <h2>Crear Contrato</h2>
+      <form id="contratoForm">
+        <label>ID Contrato:</label>
+        <input type="text" id="idContrato" required />
+
+        <label>Fecha Inicio:</label>
+        <input type="date" id="fechaInicio" required />
+
+        <label>Fecha Fin:</label>
+        <input type="date" id="fechaFin" />
+
+        <label>Tipo de Contrato:</label>
+        <select id="tipoContrato" required>
+          <option value="">Seleccione...</option>
+          <option value="Indefinido">Indefinido</option>
+          <option value="Temporal">Temporal</option>
+        </select>
+
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section id="lista">
+      <h2>Contratos Registrados</h2>
+      <ul id="contratosList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>HTML | CSS | JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
